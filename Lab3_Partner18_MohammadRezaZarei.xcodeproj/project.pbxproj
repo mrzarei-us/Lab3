@@ -27,6 +27,7 @@
 		197D927F2EB9C87500B13FE6 /* Lab3_Partner18_MohammadRezaZarei.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lab3_Partner18_MohammadRezaZarei.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		197D928F2EB9C87700B13FE6 /* Lab3_Partner18_MohammadRezaZareiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Lab3_Partner18_MohammadRezaZareiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		197D92992EB9C87800B13FE6 /* Lab3_Partner18_MohammadRezaZareiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Lab3_Partner18_MohammadRezaZareiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		19BA48812EBFE2AD00ECA0F5 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +80,7 @@
 				197D92922EB9C87700B13FE6 /* Lab3_Partner18_MohammadRezaZareiTests */,
 				197D929C2EB9C87800B13FE6 /* Lab3_Partner18_MohammadRezaZareiUITests */,
 				197D92802EB9C87500B13FE6 /* Products */,
+				19BA48812EBFE2AD00ECA0F5 /* README.md */,
 			);
 			sourceTree = "<group>";
 		};

@@ -30,4 +30,6 @@
 - Persist best score with `AppStorage`.
 
 ---
-**Repo & Video**: 
+**Repo & Video**: Click the link below to watch the demo of the project:
+
+[ Watch Demo Video](Media/Lab3_Demo.mp4)
